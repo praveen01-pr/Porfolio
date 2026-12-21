@@ -17,6 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://praveenprakash.vercel.app"),
   title: "R. Praveen Prakash | Software Developer & AI/ML Portfolio",
   description:
     "Portfolio of R. Praveen Prakash — Computer Science (Data Science) graduate specializing in full-stack development (React, Spring Boot, Flask) and AI/ML solutions.",
@@ -37,6 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: "https://praveenprakash.vercel.app",
     title: "R. Praveen Prakash | Software Developer & AI/ML Portfolio",
     description:
       "Building intelligent applications, scalable full-stack software, and AI-powered products.",
